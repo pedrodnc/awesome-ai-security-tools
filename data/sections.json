@@ -3256,6 +3256,25 @@
             "updated": "2026-08-31",
             "snapshot": "2026-08-31"
           }
+        },
+        {
+          "name": "SecTestAi Assessment Skill",
+          "repo": "sectestai-sec/sectestai-assessment-skill",
+          "desc": "Claude Code skill encoding an authorized Web and API assessment workflow: authorization record, scoped access-control plan, evidence ledger, and a report separating confirmed findings from what could not be confirmed.",
+          "status": [
+            "commercial_open"
+          ],
+          "license": "MIT",
+          "flags": [
+            "commercial_features",
+            "authorized_testing_only"
+          ],
+          "related": [
+            {
+              "label": "SecTestAi",
+              "url": "https://www.sectestai.com"
+            }
+          ]
         }
       ]
     },

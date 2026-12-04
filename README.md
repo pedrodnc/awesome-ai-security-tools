@@ -320,6 +320,8 @@ Autonomous and semi-autonomous AI agents for penetration testing, exploitation, 
   - **Related:** [pentest-ai](https://github.com/0xSteph/pentest-ai) · [Burp Suite MCP Server](https://github.com/PortSwigger/mcp-server)
 - **[Forefy .context](https://github.com/forefy/.context)** 🟢 — MIT-licensed collection of AI-agent Skills, Goals, and Dynamic Workflows for security auditing, authorized penetration testing, and research across web, cloud, blockchain, and defensive workflows. *(Forefy)* — **note:** agent-interpreted skill and workflow bundle rather than a deterministic scanner; includes active offensive procedures, so review and pin content before use and run it only in isolated, authorized assessments. The hosted AI Security Registry is a separate SaaS-backed catalog that publishes commit provenance and project-generated scan/audit metadata. *(★ 133 · updated 2026-08-31)*
   - **Related:** [AI Security Registry](https://forefy.com/asr) · [Review methodology](https://forefy.com/asr/docs/supply-chain-defense) · [OpenAPI schema](https://forefy.com/docs/openapi.json)
+- **[SecTestAi Assessment Skill](https://github.com/sectestai-sec/sectestai-assessment-skill)** 🟠 — Claude Code skill encoding an authorized Web and API assessment workflow: authorization record, scoped access-control plan, evidence ledger, and a report separating confirmed findings from what could not be confirmed.
+  - **Related:** [SecTestAi](https://www.sectestai.com)
 
 ---
 
